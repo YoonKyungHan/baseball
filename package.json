@@ -17,7 +17,7 @@
   "author": "야구게임 개발팀",
   "license": "MIT",
   "dependencies": {
-    "ws": "^8.14.2",
+    "ws": "^8.20.1",
     "kafkajs": "^2.2.4",
     "dotenv": "^16.4.5"
   },
